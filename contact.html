@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Crust</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <a href="index.html"><img src="images/logo.webp" alt="The Crust logo" width="56" height="56"></a>
+        <button type="button" id="menubutton">Menu</button>
+        <nav id="navlinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="outlets.html">Outlets</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="tel:+918302883032" class="cta">Call Us</a>
+        </nav>
+    </header>
+    <main>
+        <section class="block creamblock">
+            <h1>Custom cakes &amp; catering</h1>
+            <p>Tell us what you need. Email: thecrustjpr@gmail.com | Phone: +91 83028 83032</p>
+            <!-- Fallback: mailto. Replace action with your Google Form link later -->
+            <form id="contact-form" action="mailto:thecrustjpr@gmail.com">
+                <label for="fullname">Name</label>
+                <input type="text" id="fullname" name="name" required minlength="2">
+                <label for="phone">Phone</label>
+                <input type="number" id="phone" name="phone" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Cake or catering details</label>
+                <input type="text" id="message" name="message" required minlength="5" maxlength="200">
+                <button type="submit" class="cta">Send Enquiry</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>The Crust, Jaipur | <a href="https://www.instagram.com/thecrustofficial">Instagram</a> | <a href="outlets.html">Outlets</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
