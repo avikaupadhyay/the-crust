@@ -84,7 +84,14 @@ a { color: #E5197A; }
     border-radius: 0 0 48px 48px;
 }
 #heroimage { position: relative; text-align: center; }
-#slideimg { max-height: 320px; }
+#slideimg {
+    max-height: 320px;
+    opacity: 1;
+    transition: opacity 0.6s;
+}
+#slideimg.fade {
+    opacity: 0;
+}
 #badge {
     position: absolute;
     top: 0;
