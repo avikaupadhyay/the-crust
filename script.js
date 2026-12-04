@@ -52,10 +52,16 @@ if (filterbox !== null) {
         { file: 'images/biscoff-tub-cake.webp', name: 'Biscoff Tub Cake' }
     ];
     let slideindex = 0;
-    setInterval(function () {
-        slideindex = (slideindex + 1) % slides.length;
-        slideimg.setAttribute('src', slides[slideindex].file);
-        slideimg.setAttribute('alt', slides[slideindex].name);
+        setInterval(function () {
+        // Step 1: fade the old picture out
+        slideimg.classList.add('fade');
+        // Step 2: after 0.6 seconds, swap the picture and fade it back in
+        setTimeout(function () {
+            slideindex = (slideindex + 1) % slides.length;
+            slideimg.setAttribute('src', slides[slideindex].file);
+            slideimg.setAttribute('alt', slides[slideindex].name);
+            slideimg.classList.remove('fade');
+        }, 600);
     }, 3000);
 
     // Reviews slider
